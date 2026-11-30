@@ -110,6 +110,7 @@ We draw from two tiers of upstream repositories:
 | [Intelligent-Internet/II-Commons-Skills](https://github.com/Intelligent-Internet/II-Commons-Skills) | 2 | Fast, daily-updated skill and CLI for deterministic retrieval across arXiv, PubMed/PMC, and supported US policy corpora |
 | [yorkeccak/scientific-skills](https://github.com/yorkeccak/scientific-skills) | 21 | Natural-language scientific literature search skills with semantic retrieval across PubMed, arXiv, ChEMBL, DrugBank, and more |
 | [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | 90 | Structured deep-research workflow skill (outline + investigation) with human-in-the-loop control for academic, technical, and market research |
+| [marcello-pichini/ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker) | 4 | Open catalog of AI-enabled scientific discoveries, each linked to its original source with an evidence level; remote read-only MCP server and Claude Code plugin (MIT code, CC BY 4.0 data) |
 
 #### Neuroscience
 

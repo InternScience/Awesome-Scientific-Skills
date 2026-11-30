@@ -106,6 +106,7 @@
 |---|---|---|
 | [yorkeccak/scientific-skills](https://github.com/yorkeccak/scientific-skills) | 21 | 支持自然语言科研文献检索，可跨 PubMed、arXiv、ChEMBL、DrugBank 等进行语义检索 |
 | [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | 90 | 结构化 deep-research workflow skill（大纲 + 调研），适合学术、技术和市场研究，并支持 human-in-the-loop |
+| [s-cyancat/paper-reading-skill](https://github.com/s-cyancat/paper-reading-skill) | 0 | 纯 Python 标准库零依赖的多语言论文发现（HF Daily Papers + OpenAlex + arXiv）、四层精读与白底高清原图提取、Obsidian 本地归档 Skill |
 
 #### 神经科学
 

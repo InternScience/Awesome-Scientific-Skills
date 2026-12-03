@@ -110,6 +110,7 @@ We draw from two tiers of upstream repositories:
 | [Intelligent-Internet/II-Commons-Skills](https://github.com/Intelligent-Internet/II-Commons-Skills) | 2 | Fast, daily-updated skill and CLI for deterministic retrieval across arXiv, PubMed/PMC, and supported US policy corpora |
 | [yorkeccak/scientific-skills](https://github.com/yorkeccak/scientific-skills) | 21 | Natural-language scientific literature search skills with semantic retrieval across PubMed, arXiv, ChEMBL, DrugBank, and more |
 | [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | 90 | Structured deep-research workflow skill (outline + investigation) with human-in-the-loop control for academic, technical, and market research |
+| [theluckystrike/crossref-doi-scholarly-metadata-mcp](https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp) | 1 | Keyless remote MCP server over the live Crossref REST API for DOI resolution, scholarly literature search, journal metadata, and research funder queries |
 
 #### Neuroscience
 

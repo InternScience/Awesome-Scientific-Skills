@@ -92,6 +92,7 @@
 |---|---|---|
 | [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | 11.5K+ | **148+ scientific skills**，覆盖 250+ 数据库（PubMed、ChEMBL、UniProt、COSMIC、ClinicalTrials.gov、SEC EDGAR 等），是本项目科学技能层的重要基础 |
 | [jaechang-hits/scicraft](https://github.com/jaechang-hits/scicraft) | 17 | **140 个经过验证的生命科学计算 skills**，包含 CI 校验结构和工作流导向参考 |
+| [HeshamFS/materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) | 96 | **24 个计算材料科学 skills**，包含用于数值稳定性、求解器、网格、收敛性、V&V、HPC 与材料本体的确定性 Python 脚本 |
 
 #### 学术写作
 

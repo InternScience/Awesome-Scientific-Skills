@@ -92,6 +92,7 @@
 |---|---|---|
 | [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | 11.5K+ | **148+ scientific skills**，覆盖 250+ 数据库（PubMed、ChEMBL、UniProt、COSMIC、ClinicalTrials.gov、SEC EDGAR 等），是本项目科学技能层的重要基础 |
 | [jaechang-hits/scicraft](https://github.com/jaechang-hits/scicraft) | 17 | **140 个经过验证的生命科学计算 skills**，包含 CI 校验结构和工作流导向参考 |
+| [JunLin615/os-optics-kit](https://github.com/JunLin615/os-optics-kit) | 6 | **光学工程技能（`optical-design`）、可复现设计案例与分析工具**，基于 MIT 开源的 OS Optics Python 引擎，覆盖成像镜头设计与自由空间/量子光路仿真 |
 
 #### 学术写作
 

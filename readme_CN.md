@@ -92,6 +92,7 @@
 |---|---|---|
 | [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | 11.5K+ | **148+ scientific skills**，覆盖 250+ 数据库（PubMed、ChEMBL、UniProt、COSMIC、ClinicalTrials.gov、SEC EDGAR 等），是本项目科学技能层的重要基础 |
 | [jaechang-hits/scicraft](https://github.com/jaechang-hits/scicraft) | 17 | **140 个经过验证的生命科学计算 skills**，包含 CI 校验结构和工作流导向参考 |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | 1 | **5 个临床与营养 `SKILL.md` 技能**（循证医学问答、检验单解读、WHO 亚太营养规划、母婴与睡眠健康、东南亚多语导航）+ 零鉴权远程 MCP（`https://healthvietnam.com/mcp`，13 个临床计算器）、16 个浏览器端计算器及 15 语种健康目录（CC BY 4.0） |
 
 #### 学术写作
 

@@ -94,6 +94,7 @@ We draw from two tiers of upstream repositories:
 |---|---|---|
 | [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | 11.5K+ | **148+ scientific skills** covering 250+ databases (PubMed, ChEMBL, UniProt, COSMIC, ClinicalTrials.gov, SEC EDGAR, etc.) - a broad foundation for this project's science tier |
 | [jaechang-hits/scicraft](https://github.com/jaechang-hits/scicraft) | 17 | **140 validated life-science computational skills** for AI coding agents, with CI-validated structure and workflow-oriented references |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | 1 | **5 clinical & nutrition `SKILL.md` skills** (medical Q&A, lab-result interpretation, WHO Asia-Pacific nutrition, wellness, SEA health) + zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 13 calculators), 16 web calculators, and 15-language health directory (CC BY 4.0) |
 
 #### Academic Writing
 

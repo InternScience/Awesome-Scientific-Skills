@@ -85,6 +85,7 @@ We draw from two tiers of upstream repositories:
 | [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | 20K+ | Large cross-agent collection (900+ skills) for Claude Code, Antigravity, and Cursor |
 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 26K+ | Curated ecosystem list for Claude Code: skills, hooks, commands, apps, and plugins |
 | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | 60K+ | Broad Claude Code ecosystem toolkit focused on performance, security, memory, and research workflows |
+| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5.6K+ | Econometrics and empirical social-science skills: data cleaning, causal inference (DiD, IV, RD), Stata/R/Python, tables and replication; 1,100+ security-audited skills in 78 collections |
 
 ### Science-Specific
 

@@ -94,6 +94,7 @@ We draw from two tiers of upstream repositories:
 |---|---|---|
 | [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | 11.5K+ | **148+ scientific skills** covering 250+ databases (PubMed, ChEMBL, UniProt, COSMIC, ClinicalTrials.gov, SEC EDGAR, etc.) - a broad foundation for this project's science tier |
 | [jaechang-hits/scicraft](https://github.com/jaechang-hits/scicraft) | 17 | **140 validated life-science computational skills** for AI coding agents, with CI-validated structure and workflow-oriented references |
+| [kaider22/clinical-research-sop](https://github.com/kaider22/clinical-research-sop) | 0 | 12-stage clinical research SOP (P01–P12) with 12 modular `SKILL.md` skills, 4 runnable Python biostatistics/RNA-seq pipelines, and an [interactive checklist](https://kaider22.github.io/clinical-research-sop/) for PRISMA 2020, TRIPOD+AI, CLAIM 2024, STROBE-MR, and PROBAST+AI |
 
 #### Academic Writing
 

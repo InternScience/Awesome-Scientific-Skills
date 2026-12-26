@@ -94,6 +94,7 @@ We draw from two tiers of upstream repositories:
 |---|---|---|
 | [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | 11.5K+ | **148+ scientific skills** covering 250+ databases (PubMed, ChEMBL, UniProt, COSMIC, ClinicalTrials.gov, SEC EDGAR, etc.) - a broad foundation for this project's science tier |
 | [jaechang-hits/scicraft](https://github.com/jaechang-hits/scicraft) | 17 | **140 validated life-science computational skills** for AI coding agents, with CI-validated structure and workflow-oriented references |
+| [AssayGuard](https://github.com/minzhebu0429-max/assayguard) | 0 | MIT-licensed Agent Skill and offline Python auditor for research-data preflight before statistics: flags duplicate measurements, mixed units, missing planned controls, and ambiguous experimental units; includes a reproducible public pharmacokinetics case. |
 
 #### Academic Writing
 

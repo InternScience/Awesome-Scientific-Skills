@@ -111,6 +111,12 @@ We draw from two tiers of upstream repositories:
 | [yorkeccak/scientific-skills](https://github.com/yorkeccak/scientific-skills) | 21 | Natural-language scientific literature search skills with semantic retrieval across PubMed, arXiv, ChEMBL, DrugBank, and more |
 | [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | 90 | Structured deep-research workflow skill (outline + investigation) with human-in-the-loop control for academic, technical, and market research |
 
+#### Research Operations & Reproducibility
+
+| Repository | Description |
+|---|---|
+| [Evidence Loop for Codex](https://github.com/AxiomVanguard/evidence-loop-for-codex) | MIT-licensed research workflow skill adapted from pstack: traces data provenance, preserves controlled experiment baselines and checkpoints, and verifies results against original sources before delivery. |
+
 #### Neuroscience
 
 | Repository | Stars | Description |

@@ -115,7 +115,7 @@ We draw from two tiers of upstream repositories:
 
 | Repository | Description |
 |---|---|
-| [Evidence Loop for Codex](https://github.com/zhangzhenmeng67-prog/evidence-loop-for-codex) | MIT-licensed research workflow skill adapted from pstack: traces data provenance, preserves controlled experiment baselines and checkpoints, and verifies results against original sources before delivery. |
+| [Evidence Loop for Codex](https://github.com/AxiomVanguard/evidence-loop-for-codex) | MIT-licensed research workflow skill adapted from pstack: traces data provenance, preserves controlled experiment baselines and checkpoints, and verifies results against original sources before delivery. |
 
 #### Neuroscience
 
